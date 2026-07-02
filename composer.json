@@ -1,9 +1,9 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "alekhya-atyam/northstar-crm",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "A Laravel, Vue, Inertia, and Tailwind SaaS analytics dashboard.",
+    "keywords": ["laravel", "vue", "inertia", "crm", "analytics", "dashboard"],
     "license": "MIT",
     "require": {
         "php": "^8.3",
